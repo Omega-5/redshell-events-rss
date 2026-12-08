@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Redshell: New Events</title>
+    <link>https://redshell.gg/events</link>
+    <description>Unofficial feed that adds an item whenever a new Redshell event is posted</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <lastBuildDate>Tue, 08 Dec 2026 20:30:37 +0000</lastBuildDate>
+    <item>
+      <title>New event: Mashup Contest Stream</title>
+      <link>https://forms.gle/mqzQeRtwNUbaaEQd6</link>
+      <description>Starts Sun Dec 13, 2026 19:00 UTC</description>
+      <guid isPermaLink="false">0ebbe2ca-8c63-413a-a199-acf3a7033376</guid>
+      <pubDate>Tue, 08 Dec 2026 20:30:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>New event: Mashup contest DEADLINE DATE</title>
+      <link>https://forms.gle/mqzQeRtwNUbaaEQd6</link>
+      <description>Starts Fri Dec 11, 2026 12:00 UTC</description>
+      <guid isPermaLink="false">023bd946-982f-4580-a23a-1f028a8b70c2</guid>
+      <pubDate>Tue, 08 Dec 2026 20:30:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>New event: Internet Music Tier list Part 4</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSdpEcexbrv0hhHtEPQB0fkfs98c1k1ao3SjBwRyK5LBZ6oxVA/viewform</link>
+      <description>Starts Sun Nov 15, 2026 18:30 UTC</description>
+      <guid isPermaLink="false">2c508530-2577-4bd0-b65e-0c15bf38ba31</guid>
+      <pubDate>Tue, 08 Dec 2026 20:30:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>New event: Internet Music Tierlist Part 3</title>
+      <link>https://forms.gle/pykuaAA36EWGcyeu5</link>
+      <description>Starts Sun Nov 08, 2026 18:30 UTC</description>
+      <guid isPermaLink="false">e8b40dd8-2331-4b78-92ce-1c6e39a46566</guid>
+      <pubDate>Tue, 08 Dec 2026 20:30:36 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
