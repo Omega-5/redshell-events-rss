@@ -34,5 +34,14 @@
     "startsAt": 1797188400000,
     "endsAt": null,
     "first_seen": "2026-12-08T20:30:36.781649+00:00"
+  },
+  "488fbd84-8954-4b57-bde1-b4feba37542a": {
+    "id": "488fbd84-8954-4b57-bde1-b4feba37542a",
+    "title": "Song Mashup contest stream",
+    "description": "",
+    "link": null,
+    "startsAt": 1797789600000,
+    "endsAt": null,
+    "first_seen": "2026-12-16T00:57:59.326809+00:00"
   }
 }

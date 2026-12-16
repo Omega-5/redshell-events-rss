@@ -6,7 +6,14 @@
     <description>Unofficial feed that adds an item whenever a new Redshell event is posted</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 04:44:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:57:59 +0000</lastBuildDate>
+    <item>
+      <title>New event: Song Mashup contest stream</title>
+      <link>https://redshell.gg/events</link>
+      <description>Starts Sun Dec 20, 2026 18:00 UTC</description>
+      <guid isPermaLink="false">488fbd84-8954-4b57-bde1-b4feba37542a</guid>
+      <pubDate>Wed, 16 Dec 2026 00:57:59 +0000</pubDate>
+    </item>
     <item>
       <title>New event: Mashup Contest Stream</title>
       <link>https://forms.gle/mqzQeRtwNUbaaEQd6</link>
